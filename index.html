@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حرفای یگانه 💗</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Tahoma, Arial, sans-serif;
+            color: #653b4d;
+            background:
+                radial-gradient(circle at 10% 20%, #ffd7e7 0 2px, transparent 3px),
+                radial-gradient(circle at 90% 30%, #ffc6dd 0 2px, transparent 3px),
+                linear-gradient(135deg, #fff8fb, #ffe5ef, #fff4f8);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* گل‌های تزئینی */
+        .flower {
+            position: fixed;
+            font-size: 25px;
+            opacity: 0.65;
+            pointer-events: none;
+            animation: float 6s ease-in-out infinite;
+            z-index: 0;
+        }
+
+        .f1 { top: 8%; left: 6%; }
+        .f2 { top: 25%; right: 5%; animation-delay: 1s; }
+        .f3 { top: 55%; left: 4%; animation-delay: 2s; }
+        .f4 { top: 75%; right: 6%; animation-delay: 3s; }
+        .f5 { top: 90%; left: 12%; animation-delay: 4s; }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0) rotate(-5deg);
+            }
+            50% {
+                transform: translateY(-18px) rotate(8deg);
+            }
+        }
+
+        .container {
+            position: relative;
+            z-index: 1;
+            max-width: 780px;
+            margin: auto;
+            padding: 35px 18px 60px;
+        }
+
+        /* صفحه اول */
+        .welcome {
+            text-align: center;
+            margin-top: 30px;
+            padding: 45px 25px;
+            background: rgba(255,255,255,0.82);
+            border: 2px solid #ffd0e0;
+            border-radius: 35px;
+            box-shadow: 0 15px 45px rgba(190, 80, 125, 0.15);
+            backdrop-filter: blur(5px);
+        }
+
+        .small-flower {
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        .welcome h1 {
+            color: #d65387;
+            font-size: 30px;
+            line-height: 1.8;
+            margin: 0;
+        }
+
+        .welcome p {
+            font-size: 17px;
+            line-height: 2.2;
+            color: #866171;
+            margin: 18px 0 28px;
+        }
+
+        button {
+            border: none;
+            background: linear-gradient(135deg, #ed82a8, #d85689);
+            color: white;
+            font-family: inherit;
+            font-size: 17px;
+            padding: 15px 32px;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 8px 22px rgba(210, 80, 130, 0.25);
+            transition: all 0.3s ease;
+        }
+
+        button:hover {
+            transform: translateY(-4px) scale(1.02);
+        }
+
+        /* نامه */
+        #letter {
+            display: none;
+            margin-top: 30px;
+            animation: appear 1.2s ease;
+        }
+
+        @keyframes appear {
+            from {
+                opacity: 0;
+                transform: translateY(25px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .divider {
+            text-align: center;
+            color: #df7199;
+            font-size: 24px;
+            margin: 28px 0;
+            letter-spacing: 8px;
+        }
+
+        .card {
+            position: relative;
+            background: rgba(255,255,255,0.93);
+            border: 1px solid #ffd4e2;
+            border-radius: 28px;
+            padding: 30px 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 9px 30px rgba(190, 80, 125, 0.11);
+        }
+
+        .card::before {
+            content: "🌸";
+            position: absolute;
+            top: 15px;
+            left: 18px;
+            font-size: 20px;
+            opacity: 0.65;
+        }.card h2 {
+            color: #d65387;
+            text-align: center;
+            font-size: 22px;
+            margin-top: 0;
+            margin-bottom: 22px;
+        }
+
+        .card p {
+            font-size: 17px;
+            line-height: 2.6;
+            white-space: pre-line;
+            text-align: right;
+            margin: 0;
+        }
+
+        .ending {
+            text-align: center !important;
+            color: #c84d7c;
+            font-size: 19px !important;
+            font-weight: bold;
+        }
+
+        .signature {
+            text-align: center;
+            font-size: 17px;
+            color: #a86a83;
+            line-height: 2;
+            margin-top: 35px;
+        }
+
+        .bottom-flowers {
+            text-align: center;
+            font-size: 27px;
+            margin: 30px 0 10px;
+        }
+
+        footer {
+            text-align: center;
+            color: #b77b94;
+            font-size: 13px;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 600px) {
+            .welcome h1 {
+                font-size: 25px;
+            }
+
+            .welcome {
+                padding: 35px 18px;
+            }
+
+            .card {
+                padding: 27px 20px;
+            }
+
+            .card p {
+                font-size: 16px;
+                line-height: 2.45;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- گل‌های شناور -->
+    <div class="flower f1">🌸</div>
+    <div class="flower f2">🌷</div>
+    <div class="flower f3">🌸</div>
+    <div class="flower f4">🌷</div>
+    <div class="flower f5">💗</div>
+
+    <div class="container">
+
+        <!-- صفحه اول -->
+        <div class="welcome">
+
+            <div class="small-flower">
+                🌸 💗 🌸
+            </div>
+
+            <h1>
+                حرفای یگانه به شما دوتا<br>
+                خوشگل‌بلاها 💞
+            </h1>
+
+            <p>
+                اگه می‌خواید حرفای منو بخونید،<br>
+                روی این دکمه کلیک کنید 🌷
+            </p>
+
+            <button onclick="showLetter()">
+                کلیک کنید تا ببینید 💗
+            </button>
+
+        </div>
+
+
+        <!-- نامه -->
+        <div id="letter">
+
+            <div class="divider">
+                🌷 ✿ 🌸 ✿ 🌷
+            </div>
+
+
+            <div class="card">
+
+                <h2>اول از همه... 💗</h2>
+
+                <p>
+اولاً خیلی دوستون دارم.
+دوماً، شما بهترین پدر و مادر دنیایید.
+خیلی خوشحالم که دارمتون و واقعاً خدا رو شکر می‌کنم که شما دوتا رو دارم. 🥹💞
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h2>مامان جانم 🌷</h2>
+
+                <p>
+مامان، مرسی بابت غذاهای خوشمزه‌ات.
+
+کاش بدونی چقدر توی دلم قربون صدقه‌ات می‌رم و لحظه‌به‌لحظه دلم می‌خواد محکم بغلت کنم و فشارت بدم. 🥹💗
+
+شاید همیشه بهت نگم، ولی واقعاً خیلی دوستت دارم. 🌸
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h2>بابای عزیزم 🌸</h2>
+
+                <p>
+بابا، مرسی بابت تمام زحمتات.
+
+مرسی که هر وقت حوصله‌ام سر رفت، باهام خیابون‌های تهرونو متر کردی. 😂💗
+
+مرسی که همیشه هستی و برای من زحمت می‌کشی.
+
+شاید همیشه به زبون نیارم، ولی قدر همه‌شونو می‌دونم. 🌷
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h2>و در آخر... 💞</h2>
+
+                <p class="ending">
+عاشقتونم، بی‌نهایت. 🥹💗
+
+خدا رو شکر که من این زندگی رو انتخاب کردم.
+
+تا ابد دوستون دارم. 💞🌸
+                </p>
+
+            </div>
+
+
+            <div class="bottom-flowers">
+                🌸 🌷 💗 🌷 🌸
+            </div>
+
+            <div class="signature">
+                با کلی عشق،<br>
+                از طرف یگانه برای بهترین مامان و بابای دنیا 💗
+            </div>
+
+            <footer>
+                ساخته شده با کلی عشق 🌸
+            </footer>
+
+        </div>
+
+    </div>
+
+
+    <script>
+        function showLetter() {
+
+            const letter = document.getElementById("letter");
+
+            letter.style.display = "block";setTimeout(function() {
+                letter.scrollIntoView({
+                    behavior: "smooth",
+                    block: "start"
+                });
+            }, 100);
+        }
+    </script>
+
+</body>
+</html>
